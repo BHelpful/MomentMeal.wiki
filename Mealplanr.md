@@ -7,5 +7,5 @@
 ## Installation
 * See [Mealplanr-API#Installation](https://github.com/BHelpful/BHelpful/wiki/Mealplanr-API)
 
-## Features
-* None
+## Info & Features
+* Default address to access app is: [http://localhost:4200/](http://localhost:4200/)
