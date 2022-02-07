@@ -3,7 +3,7 @@
 
 ## Prerequisites
 - [MongoDB](https://docs.mongodb.com/drivers/node/current/quick-start/)
-- Node (Read the link to install MongoDB for guide to install Node)
+- Node (min. version `17.4.0`) (Read the link to install MongoDB for guide to install Node)
   - [Yarn package manager](https://yarnpkg.com/getting-started/install)
 
 ## Installation
