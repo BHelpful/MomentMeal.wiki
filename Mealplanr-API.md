@@ -9,7 +9,7 @@
 ## Installation
 * Install or update packages by using `yarn` or `yarn install` in the console (takes a hot minute first time).
 * Generate environment file (.env) with `yarn gen:env`
-* Start the mealplanr package with `yarn start:mealplanr`
+* Start the mealplanr package with `yarn start:mp`
 
 _If you cannot update packages try removing `node_modules` and/or `yarn.lock`, and rerun `yarn`._
 
