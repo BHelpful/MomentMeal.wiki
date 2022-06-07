@@ -1,7 +1,9 @@
-# Welcome to the wiki
-Use sidepanel to find information about a application in the monorepo.
+# Welcome to the wiki of BHelpful
+If you are new to GitHub we recommend you checkout [GitHub Skills](https://skills.github.com/) to learn the basics.
 
 If you need more immediate help, you are welcome to [join our discord server](https://discord.gg/7WtMZPMv6H).
+
+Use sidepanel to find information about a application in the monorepo.
 
 # All applications
 * [Mealplanr](https://github.com/BHelpful/BHelpful/wiki/Mealplanr)
