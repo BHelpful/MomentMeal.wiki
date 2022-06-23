@@ -14,7 +14,8 @@ We use github to host code, to track issues and feature requests, as well as acc
 Pull requests are the best way to propose changes to the codebase (We use [Github Flow](https://guides.github.com/introduction/flow/index.html)). We actively welcome your pull requests:
 
 1. Create an issue, if you'd like a new feature or find a bug.
-2. Create branch from `master` by assigning yourself to an issue.
+2. Comment on an issue you'd like to work, so we can be there to assist your development.
+> (Internal): Create branch from `master` by assigning yourself to an issue and [create a branch from there](https://docs.github.com/en/issues/tracking-your-work-with-issues/creating-a-branch-for-an-issue).
 3. If you've added code that should be tested, add tests.
 4. If you've changed APIs, update the documentation.
 5. Ensure the test suite passes.
