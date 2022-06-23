@@ -5,7 +5,7 @@ If you need more immediate help, you are welcome to [join our discord server](ht
 
 Use sidepanel to find information about a application in the monorepo.
 
-# Getting Started
+# First time?
 If you are new to our repo and want to contribute, please read [Contributing](https://github.com/BHelpful/BHelpful/wiki/Contributing) and [**Getting Started**](https://github.com/BHelpful/BHelpful/wiki/Getting-Started)
 
 # All applications
