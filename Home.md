@@ -5,6 +5,8 @@ If you need more immediate help, you are welcome to [join our discord server](ht
 
 Use sidepanel to find information about a application in the monorepo.
 
+# [Getting Started](https://github.com/BHelpful/BHelpful/wiki/Getting-Started)
+
 # All applications
 * [Mealplanr](https://github.com/BHelpful/BHelpful/wiki/Mealplanr)
 * [Mealplanr API](https://github.com/BHelpful/BHelpful/wiki/Mealplanr-API)
