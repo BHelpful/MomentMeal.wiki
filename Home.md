@@ -10,5 +10,10 @@ Use sidepanel to find information about a application in the monorepo.
 * [Mealplanr API](https://github.com/BHelpful/BHelpful/wiki/Mealplanr-API)
 * [Mealplanr End-To-End](https://github.com/BHelpful/BHelpful/wiki/Mealplanr-e2e)
 
+# Development
+
+## Debugging
+The simplest way to debug (when working from Visual Studio Code) is to install the [Javascript Debugger](https://marketplace.visualstudio.com/items?itemName=ms-vscode.js-debug) and enable auto attach. This will automatically enable debugging every time you simply start a node script in the integrated terminal in VS code.
+
 # Other
 * [Contributing](https://github.com/BHelpful/BHelpful/wiki/Contributing)
