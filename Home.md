@@ -6,9 +6,4 @@ If you need more immediate help, you are welcome to [join our discord server](ht
 Use sidepanel to find information about a application in the monorepo.
 
 # First time?
-If you are new to our repo and want to contribute, please read [Contributing](https://github.com/BHelpful/BHelpful/wiki/Contributing) and [**Getting Started**](https://github.com/BHelpful/BHelpful/wiki/Getting-Started)
-
-# All applications
-* [Mealplanr](https://github.com/BHelpful/BHelpful/wiki/Mealplanr)
-* [Mealplanr API](https://github.com/BHelpful/BHelpful/wiki/Mealplanr-API)
-* [Mealplanr End-To-End](https://github.com/BHelpful/BHelpful/wiki/Mealplanr-e2e)
+If you are new to our repo and want to contribute, please read [Contributing](https://github.com/BHelpful/MealTime/blob/master/DOCS/CONTRIBUTING.md) and [**Getting Started**](https://github.com/BHelpful/MealTime/blob/master/DOCS/HOW_TOs/HOW_TO_get_started.md)
