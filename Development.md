@@ -1,2 +1,0 @@
-# Debugging
-The simplest way to debug (when working from Visual Studio Code) is to install the [Javascript Debugger](https://marketplace.visualstudio.com/items?itemName=ms-vscode.js-debug) and enable auto attach. This will automatically enable debugging every time you simply start a node script in the integrated terminal in VS code.
